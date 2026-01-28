@@ -135,6 +135,14 @@
     background-image: url("../ressources/people/af.jpg");
 }
 
+#od{
+    background-image: url("../ressources/people/od.jpg");
+}
+
+#tb{
+    background-image: url("../ressources/people/tb.png");
+}
+
 #logo-mail{
     height: 30px;
     width: 30px;
