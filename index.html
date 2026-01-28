@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Comedo</title>
+    <link rel="icon" href="./ressources/comedo.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Bootstrap core CSS -->
+    <link href="../../dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="./css/index.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <!--<link href="album.css" rel="stylesheet">-->
+
+    <script src="./js/index.js"></script>
+  </head>
+
+  <body>
+    
+    <main role="main">
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Presentation Generale -->
+      <section class="jumbotron text-center d-flex align-items-center" id="title-section">
+        <div class="container">
+          <h1 class="jumbotron-heading">Comedo</h1>
+          <p class="lead fw-light">Le projet Comedo vise à explorer différentes modalités de visualisation des choix alimentaires et de leur impact écologique dans les espaces de restauration collective. Il s’intéresse aux leviers permettant de rendre ces visualisations plus claires et impactantes, dans le but d’aider les usagers à s’informer et à prendre des décisions plus éclairées. </p>
+        </div>
+      </section>
+      <!-- [END] Presentation Generale -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Navigation -->
+      <section class="album py-5">
+        <div class="container">
+          <div class="row">
+
+            <!-- Code -->
+            <div class="col-md-4">
+              <div class="card mb-4 box-shadow p-3">
+                <div class="logo-tool" id="logo-code"></div>
+                <div class="card-body">
+                  <p class="card-text text-center">The code running behind Comedo.</p>
+                  <div class="d-flex justify-content-center align-items-center">
+                    <div class="btn-group">
+                      <a href="https://gitlab.inria.fr/ebrasier/comedo" target="_blank" class="btn btn-sm btn-outline-secondary">View</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Research articles -->
+            <div class="col-md-4">
+              <div class="card mb-4 box-shadow p-3">
+                <div class="logo-tool" id="logo-research"></div>
+                <div class="card-body">
+                  <p class="card-text text-center">Research articles linked to Comedo.</p>
+                  <div class="d-flex justify-content-center align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-secondary" id="btn-go-to-research">View</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Communication -->
+            <div class="col-md-4">
+              <div class="card mb-4 box-shadow p-3">
+                <div class="logo-tool" id="logo-communication"></div>
+                <div class="card-body">
+                  <p class="card-text text-center">Communication events for Comedo.</p>
+                  <div class="d-flex justify-content-center align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-secondary" id="btn-go-to-communication">View</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Environmental impact -->
+            <div class="col-md-4">
+              <div class="card mb-4 box-shadow p-3">
+                <div class="logo-tool" id="logo-environment"></div>
+                <div class="card-body">
+                  <p class="card-text text-center">Environmental impact of Comedo.</p>
+                  <div class="d-flex justify-content-center align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-secondary" id="btn-go-to-ecology">View</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experiment -->
+            <div class="col-md-4">
+              <div class="card mb-4 box-shadow p-3">
+                <div class="logo-tool" id="logo-experiment"></div>
+                <div class="card-body">
+                  <p class="card-text text-center">Informations about experiments.</p>
+                  <div class="d-flex justify-content-center align-items-center">
+                    <div class="btn-group">
+                      <a type="button" class="btn btn-sm btn-outline-secondary" target="_blank" href="./experiments.html">View</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contacts -->
+            <div class="col-md-4">
+              <div class="card mb-4 box-shadow p-3">
+                <div class="logo-tool" id="logo-contacts"></div>
+                <div class="card-body">
+                  <p class="card-text text-center">People involved in the project Comedo.</p>
+                  <div class="d-flex justify-content-center align-items-center">
+                    <div class="btn-group">
+                      <button type="button" class="btn btn-sm btn-outline-secondary" id="btn-go-to-contacts">View</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+      <!-- [END] Navigation -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Research -->
+      <section class="py-5 bg-light" id="research" >
+        <div class="container text-start">
+          <h2 class="mb-4 text-center">Research's Publications</h2>
+
+          <!-- [START] Legend -->
+          <div class="container my-4">
+            <div class="d-flex flex-wrap gap-3 align-items-center justify-content-center">
+              
+              <!-- Article -->
+              <div class="d-flex align-items-center gap-2 article">
+                <span class="legend-dot"></span>
+                <span>Article</span>
+              </div>
+
+              <!-- Poster -->
+              <div class="d-flex align-items-center gap-2 poster">
+                <span class="legend-dot"></span>
+                <span>Poster</span>
+              </div>
+
+              <!-- Workshop -->
+              <div class="d-flex align-items-center gap-2 workshop">
+                <span class="legend-dot"></span>
+                <span>Workshop</span>
+              </div>
+
+              <!-- Demo -->
+              <div class="d-flex align-items-center gap-2 demo">
+                <span class="legend-dot"></span>
+                <span>Demo</span>
+              </div>
+
+            </div>
+          </div>
+          <!-- [END] Legend -->
+    
+          <!-- Brasier_EFP_2025 -->
+          <div class="mb-4 mt-4 d-flex gap-3 align-items-stretch poster">
+            <div class="indication"></div> 
+            <div class="picture-article" id="Brasier_EFP_2025"></div> 
+            <div class="d-flex align-items-center">
+              <p class="fw-light mb-0">
+                <span class="fw-light">Eugenie Brasier, Yvonne Jansen, Pierre Dragicevic, Martin Hachet</span>.
+                <span class="fw-normal">Exploring the Feasibility of a Participatory Data Physicalization of CO₂e Emissions for Dietary Choices in Collective Catering Settings</span>.
+                <span class="fw-light fst-italic">VIS 2025 - (poster track)</span>,
+                <span class="fw-light">Nov 2025</span>,
+                <span class="fw-light">Vienna, Austria</span>.
+                <span class="fw-light">2025</span>.
+                <span class="fw-light">⟨hal-05195257⟩</span>
+              </p>
+            </div>
+          </div>
+          <div class="mb-4 mt-4 d-flex gap-3 flex-wrap justify-content-center">
+            <a class="text-decoration-none btn btn-sm btn-outline-secondary" target="_blank" href="https://u-bordeaux.hal.science/UNIV-BORDEAUX/hal-05195257v1" style="border:0px;">
+              ➝ Lire le papier de Poster
+            </a>
+          </div>
+
+          <!-- Brasier_EEP_2025 -->
+          <div class="mb-4 mt-4 d-flex gap-3 align-items-stretch workshop">
+            <div class="indication"></div> 
+            <div class="picture-article" id="Brasier_EEP_2025"></div> 
+            <div class="d-flex align-items-center">
+              <p class="fw-light mb-0">
+                <span class="fw-light">Eugenie Brasier, Martin Hachet, Pierre Dragicevic, Yvonne Jansen</span>.
+                <span class="fw-normal">An Exploration of Engaging People in Daily Participatory Data Physicalization Tools</span>.
+                <span class="fw-light fst-italic">In Proceedings of the Workshop on Envisioning a Research Agenda for Input Visualization</span>,
+                <span class="fw-light">IEEE VIS 2025</span>.
+                <span class="fw-light">Nov 2025</span>,
+                <span class="fw-light">Vienna, Austria</span>.
+                <span class="fw-light">2025</span>.
+                <span class="fw-light">⟨hal-05195257⟩</span>
+              </p>
+            </div>
+          </div>
+          <div class="mb-4 mt-4 d-flex gap-3 flex-wrap justify-content-center">
+            <a class="text-decoration-none btn btn-sm btn-outline-secondary" target="_blank" href="https://osf.io/2rfkh/files/y6ags" style="border:0px;">
+              ➝ Lire le papier de Workshop
+            </a>
+          </div>
+
+        </div>
+      </section>
+      <!-- [END] Research -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Communication -->
+      <section class="py-5" id="communication">
+        <div class="container text-start">
+          <h2 class="mb-4 text-center">Communication events</h2>
+
+          <!-- 21.10.2025 -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch communication">
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="picture-communication" id="picture-2025-10-21"></div> 
+              <div class="d-flex align-items-center">
+                <p class="fw-light mb-0">
+                  (<span class="fw-light">21.10.2025</span>).
+                  <span class="fw-normal">Formation changement de comportement et pratiques de consommation (Rencontres des transitions)</span>
+                  <span class="fw-light">Maison Ecocitoyenne de Bordeaux</span>.
+                </p>
+              </div>
+            </div>
+            <div class="mb-4 mt-4 d-flex gap-3 flex-wrap justify-content-center">
+              <a class="text-decoration-none btn btn-sm btn-outline-secondary" target="_blank" href="https://www.u-bordeaux.fr/universite/nos-engagements/transitions/rencontres-des-transitions" style="border:0px;">
+                ➝ Voir l'évènement
+              </a>
+            </div>
+          </div>
+
+          <!-- 16.06.2025 -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch communication">
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="picture-communication" id="picture-2025-06-16"></div> 
+              <div class="d-flex align-items-center">
+                <p class="fw-light mb-0">
+                  (<span class="fw-light">16.06.2025</span>).
+                  <span class="fw-normal">Accueil des stagiaires de seconde.</span>
+                  <span class="fw-light">Centre Inria de Bordeaux</span>.
+                </p>
+                </div>
+            </div>
+            <div class="mb-4 mt-4 d-flex gap-3 flex-wrap justify-content-center">
+              <a class="text-decoration-none btn btn-sm btn-outline-secondary" target="_blank" href="https://www.linkedin.com/posts/inria-universite-bordeaux_bienvenue-aux-30-%C3%A9l%C3%A8ves-de-seconde-de-activity-7341076564710748160-l029?utm_source=share&utm_medium=member_desktop&rcm=ACoAABvIPiQBCSS_Se53ZjeUXr5GaUxYIxGPxk8" style="border:0px;">
+                ➝ Voir le post Linkedin
+              </a>
+            </div>
+          </div>
+
+          <!-- 27.03.2025 (Podcast) -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch communication">
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="picture-communication" id="picture-2025-03-27"></div> 
+              <div class="d-flex align-items-center">
+                <p class="fw-light mb-0">
+                  <span class="fw-light">Suzanne Fleury, Ambre Assor, Aymeric Ferron, Eugenie Brasier</span>.
+                  (<span class="fw-light">27.03.2025</span>).
+                  <span class="fw-normal">Déchets, alimentation, carbone : explorer notre impact grâce au numérique</span>
+                  (<span class="fw-light">épisode 13</span>).
+                  <span class="fw-light">Dans</span>
+                  <span class="fw-light fst-italic">Désassemblons le numérique</span>.
+                  <span class="fw-light">Centre Inria de Bordeaux</span>.
+                </p>
+              </div>
+            </div>
+            <div class="mb-4 mt-4 d-flex gap-3 flex-wrap justify-content-center">
+              <a class="text-decoration-none btn btn-sm btn-outline-secondary" target="_blank" href="https://www.inria.fr/fr/dechets-alimentation-carbone-impact-podcast" style="border:0px;">
+                ➝ Écouter le Podcast
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <!-- [END] Communication -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+
+
+<!-- [START] Ecological Impact of the Hybrid Version -->
+      <section class="py-5 bg-light" id="ecology">
+        <div class="container text-start">
+          <h2 class="mb-5 text-center">Ecological Impact of the Hybrid Version of Comedo</h2>
+          <p class="fw-light">
+            To calculate the environmental footprint of Comedo, we need to make a comparison between it's building CO₂e cost and the potential benefits of the project in term of people behavior changes.
+            For this analyse, we only focuse on the hybrid version of Comedo (tangible INPUT - virtual OUTPUT).
+          </p>
+          <h4 class="mb-5 text-center">Building Cost</h4>
+          <div class="container my-4">
+            <table class="table fw-light text-center">
+              <thead>
+                <tr class="table-light">
+                  <th scope="col"></th>
+                  <th scope="col">Quantity</th>
+                  <th scope="col">Env. Cost</th>
+                  <th scope="col">Source</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="table-default">
+                  <td class="text-start">Raspberry Pi 5 (+ 1 month functionning)</th>
+                  <td>1</td>
+                  <td class="fw-normal">6,50 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (1)
+                    </span>
+                  </td>
+                </tr>
+                <tr class="table-default">
+                  <td class="text-start">Raspberry Pi 5' fan</th>
+                  <td>1</td>
+                  <td class="fw-normal">1,50 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (2)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">ESP32</th>
+                  <td>1</td>
+                  <td class="fw-normal">2,30 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (3)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">PCB</th>
+                  <td>12</td>
+                  <td class="fw-normal">0,04 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (4)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">Shift Register</th>
+                  <td>96</td>
+                  <td class="fw-normal">0,60 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (5)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">Phototransistor</th>
+                  <td>96</td>
+                  <td class="fw-normal">0,01 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (6)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">Resistor</th>
+                  <td>96</td>
+                  <td class="fw-normal">0,01 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (7)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">Rivet</th>
+                  <td>24</td>
+                  <td class="fw-normal">0,01 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (8)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">TV Screen (+ 1 month functionning)</th>
+                  <td>1</td>
+                  <td class="fw-normal">370 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (9)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">MDF Panel</th>
+                  <td>1</td>
+                  <td class="fw-normal">6,60 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (10)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">3D printed shapes</th>
+                  <td>1</td>
+                  <td class="fw-normal">0,10 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block hover-grow" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (11)
+                    </span>
+                  </td>
+                </tr>
+              </tbody>
+              <thead>
+                <tr>
+                  <th  class="text-start" colspan="2">TOTAL</th>
+                  <th>??? Kg.CO₂e</th>
+                  <th></th>
+                </tr>
+              </thead>
+            </table>
+          </div>
+          <h4 class="mb-5 text-center">functionning Cost</h4>
+          <div class="container my-4">
+            <table class="table fw-light text-center">
+              <thead>
+                <tr class="table-light">
+                  <th scope="col"></th>
+                  <th scope="col">Quantity</th>
+                  <th scope="col">Env. Cost</th>
+                  <th scope="col">Source</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="table-default">
+                  <td class="text-start">Raspberry Pi 5 energy</th>
+                  <td>1 month</td>
+                  <td class="fw-normal">0,50 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (1)
+                    </span>
+                  </td>
+                </tr>
+                
+                <tr>
+                  <td class="text-start">ESP32</th>
+                  <td>1</td>
+                  <td class="fw-normal">2,30 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (3)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">PCB</th>
+                  <td>12</td>
+                  <td class="fw-normal">0,04 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (4)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">Shift Register</th>
+                  <td>96</td>
+                  <td class="fw-normal">0,60 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (5)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">Phototransistor</th>
+                  <td>96</td>
+                  <td class="fw-normal">0,01 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (6)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">Resistor</th>
+                  <td>96</td>
+                  <td class="fw-normal">0,01 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (7)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">Rivet</th>
+                  <td>24</td>
+                  <td class="fw-normal">0,01 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (8)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">TV Screen (+ 1 month functionning)</th>
+                  <td>1</td>
+                  <td class="fw-normal">370 (+ 0,5) Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (9)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">MDF Panel</th>
+                  <td>1</td>
+                  <td class="fw-normal">6,60 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (10)
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="text-start">3D printed shapes</th>
+                  <td>1</td>
+                  <td class="fw-normal">0,10 Kg.CO₂e</td>
+                  <td>
+                    <span class="d-inline-block hover-grow" tabindex="0" data-toggle="tooltip" title="Disabled tooltip" style="cursor: pointer;">
+                      (11)
+                    </span>
+                  </td>
+                </tr>
+              </tbody>
+              <thead>
+                <tr>
+                  <th  class="text-start" colspan="2">TOTAL</th>
+                  <th>??? Kg.CO₂e</th>
+                  <th></th>
+                </tr>
+              </thead>
+            </table>
+          </div>
+        </div>
+      </section>
+      <!-- [END] Ecological Impact -->
+
+
+
+      <!-- [START] Contacts -->
+      <section class="py-5" id="contacts">
+        <div class="container text-center">
+          <h2 class="mb-4">Contacts</h2>
+          <div class="row justify-content-center">
+
+            <!-- Martin Hachet -->
+            <div class="col-6 col-md-3 mb-5 mt-3">
+              <div class="rounded-circle mb-2 people" id="mh"></div>
+              <h5 class="mb-1">Martin Hachet</h6>
+              <p class="mb-2 fw-light">Inria Bordeaux</p>
+              <a href="mailto:martin.hachet@inria.fr"><div id="logo-mail"></div></a>
+            </div>
+      
+            <!-- Yvonne Jansen -->
+            <div class="col-6 col-md-3 mb-4 mt-3">
+              <div class="rounded-circle mb-2 people" id="yj"></div>
+              <h5 class="mb-1">Yvonne Jansen</h6>
+              <p class="mb-2 fw-light">Inria Bordeaux</p>
+              <a href="mailto:yvonne.jansen@inria.fr"><div id="logo-mail"></div></a>
+            </div>
+      
+            <!-- Pierre Dragicevic -->
+            <div class="col-6 col-md-3 mb-4 mt-3">
+              <div class="rounded-circle mb-2 people" id="pd"></div>
+              <h5 class="mb-1">Pierre Dragicevic</h6>
+              <p class="mb-2 fw-light">Inria Bordeaux</p>
+              <a href="mailto:pierre.dragicevic@inria.fr"><div id="logo-mail"></div></a>
+            </div>
+
+            <!-- Eugénie Brasier -->
+            <div class="col-6 col-md-3 mb-4 mt-3">
+              <div class="rounded-circle mb-2 people" id="eb"></div>
+              <h5 class="mb-1">Eugénie Brasier</h6>
+              <p class="mb-2 fw-light">Inria Bordeaux</p>
+              <a href="mailto:eugenie.brasier@inria.fr"><div id="logo-mail"></div></a>
+            </div>
+      
+            <!-- Marthe-Aline Jutand -->
+            <div class="col-6 col-md-3 mb-4 mt-3">
+              <div class="rounded-circle mb-2 people" id="maj"></div>
+              <h5 class="mb-1">Marthe-Aline Jutand</h6>
+              <p class="mb-2 fw-light">CeDS</p>
+              <a href="mailto:marthe-aline.jutand@u-bordeaux.fr"><div id="logo-mail"></div></a>
+            </div>
+      
+            <!-- Camille Croizier -->
+            <div class="col-6 col-md-3 mb-4 mt-3">
+              <div class="rounded-circle mb-2 people" id="cc"></div>
+              <h5 class="mb-1">Camille Croizier</h6>
+              <p class="mb-2 fw-light">CeDS</p>
+              <a href="mailto:camille.croizier@u-bordeaux.fr"><div id="logo-mail"></div></a>
+            </div>
+
+            <!-- Marion Salomé -->
+            <div class="col-6 col-md-3 mb-4 mt-3">
+              <div class="rounded-circle mb-2 people" id="ms"></div>
+              <h5 class="mb-1">Marion Salomé</h6>
+              <p class="mb-2 fw-light">Living Lab Alimentation (UB)</p>
+              <a href="mailto:marion.salome@u-bordeaux.fr"><div id="logo-mail"></div></a>
+            </div>
+
+            <!-- Alexandre Fruchet -->
+            <div class="col-6 col-md-3 mb-4 mt-3">
+              <div class="rounded-circle mb-2 people" id="af"></div>
+              <h5 class="mb-1">Alexandre Fruchet</h6>
+              <p class="mb-2 fw-light">Living Lab (UB)</p>
+              <a href="mailto:alexandre.fruchet@u-bordeaux.fr"><div id="logo-mail"></div></a>
+            </div>
+          
+          </div>
+        </div>
+      </section>
+      <!-- [END] Contacts -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Funding -->
+      <footer class="text-muted bg-light">
+        <div class="container">
+          <p class="container d-flex justify-content-between align-items-center pt-3 pb-3" style="gap: 10px">
+            <img src="./ressources/logos/logo-france-2030.png" height="60px" width="60px">
+            Comedo est un projet qui bénéficie d'une aide de l’Etat gérée par l’Agence Nationale de la Recherche au titre du programme d’investissements d’avenir portant la référence ANR-20-IDES-0001.
+          </p>
+        </div>
+      </footer>
+      <!-- [END] Funding -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Funding -->
+      <footer class="text-muted">
+        <div class="container">
+          <div class="container d-flex justify-content-between align-items-center pb-3" style="gap: 10px">
+            <div class="logo-partnership" id="logo-inria"></div>
+            <div class="logo-partnership" id="logo-bivwac"></div>
+            <div class="logo-partnership" id="logo-ub"></div>
+            <div class="logo-partnership" id="logo-ceds"></div>
+            <div class="logo-partnership" id="logo-crous"></div>
+            <div class="logo-partnership" id="logo-bm"></div>
+          </div>
+        </div>
+      </footer>
+      <!-- [END] Partnership -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- Top button -->
+      <button type="button" class="btn" id="btn-back-to-top">↑</button>
+
+      <!-- Full screen pictures -->
+      <div id="lightbox">
+        <span id="lightbox-close" class="fw-light">✕</span>
+        <img id="lightbox-img" src="">
+      </div>
+    
+    </main>
+  </body>
+</html>
+
+

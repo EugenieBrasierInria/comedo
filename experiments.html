@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Comedo</title>
+    <link rel="icon" href="./ressources/comedo.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Bootstrap core CSS -->
+    <link href="../../dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="./css/index.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <!--<link href="album.css" rel="stylesheet">-->
+
+    <script src="./js/experiment.js"></script>
+  </head>
+
+  <body>
+    
+    <main role="main">
+
+        <!--------------------------------------------------------------------------------------------------------------------------->
+
+        <!-- [START] Title -->
+        <section class="py-5 bg-light" id="communication">
+            <div class="container text-start">
+                <h2 class="mb-4 text-center">What about your data?</h2>
+                <p class="fw-light">
+                    Each experiment run by the project's team has received an ethical approval of the ethical committee of Inria named "<b>C</b>omité <b>O</b>pérationnel d'<b>É</b>valuation des <b>R</b>isques <b>L</b>égaux et <b>É</b>thiques" also known as <b>COERLE</b>.
+                    All informations about <b>COERLE</b> can be found following the link below.
+                </p>
+                <div class="mb-4 mt-4 d-flex gap-3 flex-wrap justify-content-center">
+                    <a class="text-decoration-none btn btn-sm btn-outline-secondary" target="_blank" href="https://www.inria.fr/fr/comite-operationnel-devaluation-des-risques-legaux-et-ethiques" style="border:0px;">
+                        ➝ What is COERLE?
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- [END] Title -->
+         
+        <!--------------------------------------------------------------------------------------------------------------------------->
+        
+        <!-- [START] Navigation -->
+        <section class="album py-5">
+            <div class="container">
+                <div class="row">
+
+                    <p class="fw-light text-center">
+                      Several kind of studies are run with the Comedo project, please find all informations about how we use your data below.
+                    </p>
+                    
+                    <!-- Observation -->
+                    <div class="col-lg-3">
+                        <div class="card mb-4 box-shadow p-3">
+                            <div class="logo-tool" id="logo-observation"></div>
+                            <div class="card-body">
+                                <p class="card-text text-center">Observation</p>
+                                <div class="d-flex justify-content-center align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary" id="btn-go-to-observation">View</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Questionnaire -->
+                    <div class="col-lg-3">
+                        <div class="card mb-4 box-shadow p-3">
+                            <div class="logo-tool" id="logo-questionnaire"></div>
+                            <div class="card-body">
+                                <p class="card-text text-center">Questionnaire</p>
+                                <div class="d-flex justify-content-center align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary" id="btn-go-to-questionnaire">View</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Entretien -->
+                    <div class="col-lg-3">
+                        <div class="card mb-4 box-shadow p-3">
+                            <div class="logo-tool" id="logo-interview"></div>
+                            <div class="card-body">
+                                <p class="card-text text-center">Interview</p>
+                                <div class="d-flex justify-content-center align-items-center">
+                                    <div class="btn-group">
+                                         <button type="button" class="btn btn-sm btn-outline-secondary" id="btn-go-to-interview">View</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ateliers -->
+                    <div class="col-lg-3">
+                        <div class="card mb-4 box-shadow p-3">
+                            <div class="logo-tool" id="logo-workshop"></div>
+                            <div class="card-body">
+                                <p class="card-text text-center">Workshop</p>
+                                <div class="d-flex justify-content-center align-items-center">
+                                    <div class="btn-group">
+                                      <button type="button" class="btn btn-sm btn-outline-secondary" id="btn-go-to-workshop">View</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                </div>
+            </div>
+        </section>
+        <!-- [END] Navigation -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Observation -->
+      <section class="py-5 bg-light" id="observation">
+        <div class="container text-start">
+          <div class="logo-tool mb-4" id="logo-observation"></div>
+          <h2 class="mb-4 text-center">Observation</h2>
+
+          <p class="fw-light">
+            <b>Observation</b> stands for a method of collecting information by carefully watching people’s behavior, actions, or interactions in a particular setting, without interfering or influencing them.
+          </p>
+          
+          <!-- Which data do we collect? -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Which data do we collect?</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  You will be able to indicate the type of meal you consumed by placing a token in the corresponding column. This information will remain anonymous: it will simply be combined with that of the other participants. At the end of the day, we will take a photo of the board, with no possibility of linking a token to your identity.
+                </p>
+                <p class="fw-light mb-1">
+                  A researcher may be present nearby to observe and take notes on how users interact with the visualization and to collect any comments. These notes will not contain any information that could identify you. Feel free to ask them questions or share your impressions.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Why do we collect those data? -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Why do we collect those data?</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  The data collected will contribute to research in human–computer interaction, information visualization, and education and training sciences. They will help us better understand how users interact with this type of visualization in a real-world environment, and the effect it may have on their feelings and behavior.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- How to refuse the collection of your data? -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Why do we collect those data?</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  Your participation in the visualization is entirely voluntary. You are free not to place a token. However, if you do place a token, it will not be possible to retroactively withdraw your participation.
+                </p>
+                <p class="fw-light mb-1">
+                  If you do not wish to be observed by the researcher, simply stand a little distance away from the visualization. If you would like to observe or use the visualization but do not want your actions to be recorded in writing by the researcher, you can inform them directly. No photos, video, or audio recordings are made.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Request for information about the study -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Request for information about the study</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  If you have additional questions about the study or about your rights as a participant in this research, feel free to contact the persons listed below.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Information about the main results of the research -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Information about the main results of the research</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  If you wish to receive a written summary of the main results of this research and how they are used, please request it from the contact persons.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contacts -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Contacts</h4>
+            <div class="mb-2 mt-2 column gap-3 align-items-stretch">
+              <div class="column align-items-center mt-3">
+                <p class="fw-normal mb-1">Yvonne Jansen</p> 
+                <p class="fw-light mb-1">Chargée de recherche - Inria Bordeaux - Equipe Bivwac</p> 
+                <a class="fw-light mb-1 text-decoration-none" href="mailto:yvonne.jansen@inria.fr">yvonne.jansen@inria.fr</a> 
+              </div>
+              <div class="column align-items-center mt-3">
+                <p class="fw-normal mb-1">Eugénie Brasier</p> 
+                <p class="fw-light mb-1">Post-doctorante - Inria Bordeaux - Equipe Bivwac</p> 
+                <a class="fw-light mb-1 text-decoration-none" href="mailto:eugenie.brasier@inria.fr">eugenie.brasier@inria.fr</a> 
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <!-- [END] Observation -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Questionnaire -->
+      <section class="py-5" id="questionnaire">
+        <div class="container text-start">
+          <div class="logo-tool mb-4" id="logo-questionnaire"></div>
+          <h2 class="mb-4 text-center">Questionnaire</h2>
+
+          <p class="fw-light">
+            <b>Questionnaire</b> stands for a set of written or digital questions designed to collect information, opinions, or feedback from participants in a systematic way.
+          </p>
+
+          <!-- Description of the study -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Description of the study</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <h6>Duration:</h6>
+                <p class="fw-light mb-1">
+                  The questionnaire takes approximately 15 to 20 minutes to complete.
+                </p>
+                <h6>Procedure:</h6>
+                <p class="fw-light mb-1">
+                  Participants will be able to complete a questionnaire either online or on paper. The process is informal and should take about 15 to 20 minutes. You can fill it out at your own pace, and there is no pressure to finish quickly. The questions will ask about your experiences, opinions, and basic information, and you can also add any personal comments if you wish.
+                </p>
+                <h6>Compensation:</h6>
+                <p class="fw-light mb-1">
+                  You will not receive any compensation for participating in this study.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Which data do we collect? -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Which data do we collect?</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  The data collected will consist of your questionnaire responses and any comments you may provide. Your data will be pseudonymized: it will be linked to a participant code rather than to your name. Inria’s legal department will keep a correspondence table linking your participant code to your name (which you will provide on the informed consent form). If you request the deletion of your data, they will only communicate your participant code to us, allowing us to remove your data.
+                </p>
+                <p class="fw-light mb-1">
+                  Your data will be stored for the duration of the study and until the publication of the results, for a maximum period of two years. After that, it will be anonymized by deleting your participant code and the correspondence table, thereby removing any link to your identity. Once this is done, you will no longer be able to exercise your right to withdraw. The anonymized data may be used in scientific publications and shared on an open scientific platform, where it will remain publicly accessible indefinitely, in accordance with open science principles.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Why do we collect those data? -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Why do we collect those data?</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  The data collected will contribute to research in human–computer interaction, information visualization, and education and training sciences. They will help us better understand how users interact with this type of visualization in a real-world environment, and the effect it may have on their feelings and behavior.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Withdrawal from the study -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Withdrawal from the study</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  You are completely free to end your participation in the study at any time. Simply inform the experimenter or the contact persons (listed below). You will not be asked to provide any justification for your withdrawal.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Consequences of your withdrawal -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Consequences of your withdrawal</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  The research team will delete all experimental data related to your participation.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Request for information about the study -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Request for information about the study</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  If you have additional questions about the study or about your rights as a participant in this research, feel free to contact the persons listed below.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Information about the main results of the research -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Information about the main results of the research</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  If you wish to receive a written summary of the main results of this research and how they are used, please request it from the contact persons.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contacts -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Contacts</h4>
+            <div class="mb-2 mt-2 column gap-3 align-items-stretch">
+              <div class="column align-items-center mt-3">
+                <p class="fw-normal mb-1">Yvonne Jansen</p> 
+                <p class="fw-light mb-1">Chargée de recherche - Inria Bordeaux - Equipe Bivwac</p> 
+                <a class="fw-light mb-1 text-decoration-none" href="mailto:yvonne.jansen@inria.fr">yvonne.jansen@inria.fr</a> 
+              </div>
+              <div class="column align-items-center mt-3">
+                <p class="fw-normal mb-1">Eugénie Brasier</p> 
+                <p class="fw-light mb-1">Post-doctorante - Inria Bordeaux - Equipe Bivwac</p> 
+                <a class="fw-light mb-1 text-decoration-none" href="mailto:eugenie.brasier@inria.fr">eugenie.brasier@inria.fr</a> 
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <!-- [END] Questionnaire -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+      
+      <!-- [START] Interview -->
+      <section class="py-5 bg-light" id="interview">
+        <div class="container text-start">
+          <div class="logo-tool mb-4" id="logo-interview"></div>
+          <h2 class="mb-4 text-center">Interview</h2>
+
+          <p class="fw-light">
+            <b>Interview</b> stands for a one-on-one or small-group conversation in which a researcher asks questions to gather detailed information, experiences, or opinions from participants.
+          </p>
+
+          <!-- Description of the study -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Description of the study</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <h6>Duration:</h6>
+                <p class="fw-light mb-1">
+                  This interview will last approximately 30 minutes.
+                </p>
+                <h6>Procedure:</h6>
+                <p class="fw-light mb-1">
+                  During this semi-structured interview, the experimenter will ask you questions about your interaction with the participatory visualization, your impressions, and its perceived effects on your knowledge and eating practices. During the interview, you may choose to sit or stand as you prefer. You are allowed to take breaks whenever you feel it is necessary.
+                </p>
+                <h6>Compensation:</h6>
+                <p class="fw-light mb-1">
+                  CROUS will provide the meal in exchange for your participation in this study.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Which data do we collect? -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Which data do we collect?</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  The data collected will include: 1) minimal demographic information about you, and 2) an audio recording of the interview. This recording will be transcribed into text within a short period (a few days) and then destroyed. Your data (demographic data and interview transcript) will be pseudonymized: they will be linked to a participant code rather than your name. Inria’s legal department will keep a correspondence table linking your participant number to your name (which you will provide on the “informed consent form”). If you request deletion of your data, they will only communicate your participant code to us, allowing us to remove your data.
+                </p>
+                <p class="fw-light mb-1">
+                  Your data will be stored for the duration of the study and until publication of the results, for a maximum of two years. They will then be destroyed, except for certain text excerpts from your interview that may be used in scientific publications. Once the data are destroyed, you will no longer be able to exercise your right to withdraw.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Why do we collect those data? -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Why do we collect those data?</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  The data collected will contribute to research in human–computer interaction, information visualization, and education and training sciences. They will help us better understand how users interact with this type of visualization in a real-world environment, and the effect it may have on their feelings and behavior.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Withdrawal from the study -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Withdrawal from the study</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  You are completely free to end your participation in the study at any time. Simply inform the experimenter or the contact persons (listed below). You will not be asked to provide any justification for your withdrawal.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Consequences of your withdrawal -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Consequences of your withdrawal</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  The research team will delete all experimental data related to your participation.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Request for information about the study -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Request for information about the study</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  If you have additional questions about the study or about your rights as a participant in this research, feel free to contact the persons listed below.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Information about the main results of the research -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Information about the main results of the research</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  If you wish to receive a written summary of the main results of this research and how they are used, please request it from the contact persons.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contacts -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Contacts</h4>
+            <div class="mb-2 mt-2 column gap-3 align-items-stretch">
+              <div class="column align-items-center mt-3">
+                <p class="fw-normal mb-1">Yvonne Jansen</p> 
+                <p class="fw-light mb-1">Chargée de recherche - Inria Bordeaux - Equipe Bivwac</p> 
+                <a class="fw-light mb-1 text-decoration-none" href="mailto:yvonne.jansen@inria.fr">yvonne.jansen@inria.fr</a> 
+              </div>
+              <div class="column align-items-center mt-3">
+                <p class="fw-normal mb-1">Eugénie Brasier</p> 
+                <p class="fw-light mb-1">Post-doctorante - Inria Bordeaux - Equipe Bivwac</p> 
+                <a class="fw-light mb-1 text-decoration-none" href="mailto:eugenie.brasier@inria.fr">eugenie.brasier@inria.fr</a> 
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <!-- [END] Interview -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Workshop -->
+      <section class="py-5" id="workshop">
+        <div class="container text-start">
+          <div class="logo-tool mb-4" id="logo-workshop"></div>
+          <h2 class="mb-4 text-center">Workshop</h2>
+
+          <p class="fw-light">
+            <b>Workshop</b> stands for a set of written or digital questions designed to collect information, opinions, or feedback from participants in a systematic way.
+          </p>
+
+          <!-- Description of the study -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Description of the study</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <h6>Duration:</h6>
+                <p class="fw-light mb-1">
+                  This workshop will last approximately 1 hour.
+                </p>
+                <h6>Procedure:</h6>
+                <p class="fw-light mb-1">
+                  After creating a fictional menu and briefly interacting with the proposed visualization (20 minutes), you will be asked to take part in a group discussion on topics related to the understanding and usability of the visualization, as well as potential improvements. During this workshop, you may choose to sit or stand as you prefer. You are allowed to eat during the discussion group and to take breaks whenever you feel it is necessary.
+                </p>
+                <h6>Compensation:</h6>
+                <p class="fw-light mb-1">
+                  CROUS will provide the meal in exchange for your participation in this study.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Which data do we collect? -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Which data do we collect?</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  The data collected will include minimal demographic information about you, as well as your productions (notes, sketches, digital documents, etc.). These data will be pseudonymized: we will remove any potentially identifying information, then link the data to a participant code rather than your name. Inria’s legal department will keep a correspondence table linking your participant code to your name (which you will provide on the “informed consent form”). If you request deletion of your data, they will only communicate your participant code to us, allowing us to remove your data.
+                </p>
+                <p class="fw-light mb-1">
+                  We will also collect photographs of you, with your authorization (via a separate form). These will be stored for two years and then deleted. Some of these photos may be anonymized (faces pixelated or photos cropped to exclude identifying elements such as faces or tattoos) for use in scientific communication, if you give us permission.
+                </p>
+                <p class="fw-light mb-1">
+                  Your data will be stored for the duration of the study and until publication of the results, for a maximum of two years. They will then be anonymized by deleting your participant code and the correspondence table, after which you will no longer be able to exercise your right to withdraw. Your anonymized data (including anonymized photos) may be used in scientific publications and shared on an open science platform, where they will remain publicly accessible indefinitely, in accordance with open science principles.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Why do we collect those data? -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Why do we collect those data?</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  The data collected will contribute to research in human–computer interaction, information visualization, and education and training sciences. They will help us better understand how users interact with this type of visualization in a real-world environment, and the effect it may have on their feelings and behavior.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Withdrawal from the study -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Withdrawal from the study</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  You are completely free to end your participation in the study at any time. Simply inform the experimenter or the contact persons (listed below). You will not be asked to provide any justification for your withdrawal.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Consequences of your withdrawal -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Consequences of your withdrawal</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  The research team will delete all experimental data related to your participation.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Request for information about the study -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Request for information about the study</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  If you have additional questions about the study or about your rights as a participant in this research, feel free to contact the persons listed below.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Information about the main results of the research -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Information about the main results of the research</h4>
+            <div class="mb-2 mt-2 d-flex gap-3 align-items-stretch">
+              <div class="column align-items-center">
+                <p class="fw-light mb-1">
+                  If you wish to receive a written summary of the main results of this research and how they are used, please request it from the contact persons.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contacts -->
+          <div class="column mb-4 mt-4 justify-content-start align-items-stretch">
+            <h4>Contacts</h4>
+            <div class="mb-2 mt-2 column gap-3 align-items-stretch">
+              <div class="column align-items-center mt-3">
+                <p class="fw-normal mb-1">Yvonne Jansen</p> 
+                <p class="fw-light mb-1">Chargée de recherche - Inria Bordeaux - Equipe Bivwac</p> 
+                <a class="fw-light mb-1 text-decoration-none" href="mailto:yvonne.jansen@inria.fr">yvonne.jansen@inria.fr</a> 
+              </div>
+              <div class="column align-items-center mt-3">
+                <p class="fw-normal mb-1">Eugénie Brasier</p> 
+                <p class="fw-light mb-1">Post-doctorante - Inria Bordeaux - Equipe Bivwac</p> 
+                <a class="fw-light mb-1 text-decoration-none" href="mailto:eugenie.brasier@inria.fr">eugenie.brasier@inria.fr</a> 
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <!-- [END] Workshop -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Funding -->
+      <footer class="text-muted bg-light">
+        <div class="container">
+          <p class="container d-flex justify-content-between align-items-center pt-3 pb-3" style="gap: 10px">
+            <img src="./ressources/logos/logo-france-2030.png" height="60px" width="60px">
+            Comedo est un projet qui bénéficie d'une aide de l’Etat gérée par l’Agence Nationale de la Recherche au titre du programme d’investissements d’avenir portant la référence ANR-20-IDES-0001.
+          </p>
+        </div>
+      </footer>
+      <!-- [END] Funding -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- [START] Funding -->
+      <footer class="text-muted">
+        <div class="container">
+          <div class="container d-flex justify-content-between align-items-center pb-3" style="gap: 10px">
+            <div class="logo-partnership" id="logo-inria"></div>
+            <div class="logo-partnership" id="logo-bivwac"></div>
+            <div class="logo-partnership" id="logo-ub"></div>
+            <div class="logo-partnership" id="logo-ceds"></div>
+            <div class="logo-partnership" id="logo-crous"></div>
+            <div class="logo-partnership" id="logo-bm"></div>
+          </div>
+        </div>
+      </footer>
+      <!-- [END] Partnership -->
+
+      <!--------------------------------------------------------------------------------------------------------------------------->
+
+      <!-- Top button -->
+      <button type="button" class="btn" id="btn-back-to-top">↑</button>
+      
+    </main>
+  </body>
+</html>
+
+

@@ -1,0 +1,297 @@
+#title-section{
+    min-height: 100vh;
+    margin-bottom: 0;
+    color: black;
+    background-image: linear-gradient(rgba(255,255,255,0.75), rgba(255,255,255,0.75)), url("../ressources/background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+}
+
+.logo-partnership{
+    height: 60px;
+    width: 12%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.logo-tool{
+    height: 60px;
+    width: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.people{
+    height: 110px;
+    width: 110px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    margin: 0 auto;
+}
+
+#logo-inria{
+    background-image: url("../ressources/logos/logo-inria.png");
+}
+
+#logo-bivwac{
+    background-image: url("../ressources/logos/logo-bivwac.png");
+}
+
+#logo-ub{
+    background-image: url("../ressources/logos/logo-ub.png");
+}
+
+#logo-ceds{
+    background-image: url("../ressources/logos/logo-ceds.png");
+}
+
+#logo-crous{
+    background-image: url("../ressources/logos/logo-crous.webp");
+}
+
+#logo-bm{
+    background-image: url("../ressources/logos/logo-bm.png");
+}
+
+#logo-build{
+    background-image: url("../ressources/logos/logo-build.png");
+}
+
+#logo-code{
+    background-image: url("../ressources/logos/logo-code.png");
+}
+
+#logo-communication{
+    background-image: url("../ressources/logos/logo-communication.png");
+}
+
+#logo-environment{
+    background-image: url("../ressources/logos/logo-environment.png");
+}
+
+#logo-experiment{
+    background-image: url("../ressources/logos/logo-experiment.png");
+}
+
+#logo-research{
+    background-image: url("../ressources/logos/logo-research.png");
+}
+
+#logo-contacts{
+    background-image: url("../ressources/logos/logo-contacts.png");
+}
+
+#logo-observation{
+    background-image: url("../ressources/logos/logo-observation.png");
+}
+
+#logo-questionnaire{
+    background-image: url("../ressources/logos/logo-questionnaire.png");
+}
+
+#logo-interview{
+    background-image: url("../ressources/logos/logo-interview.png");
+}
+
+#logo-workshop{
+    background-image: url("../ressources/logos/logo-workshop.png");
+}
+
+
+#mh{
+    background-image: url("../ressources/people/mh.jpg");
+}
+
+#yj{
+    background-image: url("../ressources/people/yj.jpg");
+}
+
+#pd{
+    background-image: url("../ressources/people/pd.jpg");
+}
+
+#eb{
+    background-image: url("../ressources/people/eb.jpg");
+}
+
+#maj{
+    background-image: url("../ressources/people/maj.jpg");
+}
+
+#cc{
+    background-image: url("../ressources/people/cc.jpg");
+}
+
+#ms{
+    background-image: url("../ressources/people/ms.jpg");
+}
+
+#af{
+    background-image: url("../ressources/people/af.jpg");
+}
+
+#logo-mail{
+    height: 30px;
+    width: 30px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+    margin: 0 auto;
+    background-image: url("../ressources/logos/logo-mail.png");
+}
+
+#btn-back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  display: block;
+  font-size: 1.5em;
+  font-weight: bold;
+  padding: 0px;
+
+  color: white;
+  background-color: darkgray;
+  border: 1px solid darkgray;
+  border-radius: 100%;
+
+}
+
+#btn-back-to-top:hover {
+  color: darkgray;
+  background-color: white;
+
+}
+
+.picture-article, .picture-communication{
+    width: 100px;
+    min-height: 100px;
+    background-color: black;
+    border-radius: 5px;
+    flex-shrink: 0;
+    flex-grow: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 100%;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.indication{
+    width: 10px;
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+
+.legend-dot{
+    width: 20px;
+    height:20px;
+    border-radius: 100%;
+}
+
+.article .indication, .article .legend-dot{
+    background-color: #f4a692;
+}
+
+.poster .indication, .poster .legend-dot{
+    background-color: #f9c3b7;
+}
+
+.workshop .indication, .workshop .legend-dot{
+    background-color: #b5e1c4;
+}
+
+.demo .indication, .demo .legend-dot{
+    background-color: #c0bef6;
+}
+
+#Brasier_EFP_2025{
+    background-image: url("../ressources/research/brasier_efp_2025.png");
+}
+
+#Brasier_EEP_2025{
+    background-image: url("../ressources/research/brasier_eep_2025.jpeg");
+}
+
+#picture-journees-transistions{
+    background-image: url("../ressources/research/brasier_eep_2025.jpeg");
+}
+
+#picture-2025-10-21{
+    background-image: url("../ressources/communication/picture-2025-10-21.jpg");
+}
+
+#picture-2025-06-16{
+    background-image: url("../ressources/communication/picture-2025-06-16.jpg");
+}
+
+#picture-2025-03-27{
+    background-image: url("../ressources/communication/picture-2025-03-27.png");
+}
+
+/* Loupe au hover */
+.picture-communication::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.35) 
+              url("../ressources/logos/logo-magnifying.png") no-repeat center;
+  background-size: 50px 50px; /* taille de la loupe */
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.picture-communication:hover::after {
+  opacity: 1;
+}
+
+/* Lightbox plein écran */
+#lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(150,150,150,0.85);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+#lightbox.active {
+  display: flex;
+}
+
+#lightbox-img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 6px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+#lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 32px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hover-grow {
+  transition: transform 0.2s ease-in-out;
+}
+
+.hover-grow:hover {
+  transform: scale(1.1);
+}
